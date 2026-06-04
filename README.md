@@ -389,6 +389,3 @@ MIT License - see LICENSE file for details
 
 ---
 
-**Built with ❤️ for economic analysis and insights**
-
-*Last updated: December 2024*
